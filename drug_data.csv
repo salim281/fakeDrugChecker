@@ -1,0 +1,601 @@
+drug_name,nafdac_number,manufacturer,batch_number,expiry_year,product_strength,label
+Metformin 500mg,22-3058-324,May & Baker,BATCH104961,2026,100mg,0
+Multivitamin,XX-5620-581,Import Only,UNKNOWN,2025,333mg,1
+Azithromycin 250mg,09-9936-162,Unknwon Pharma,B37869,2026,750mg,1
+Amitriptyline 25mg,35-1881-214,Pharmaforce,BATCH686460,2027,500mg,0
+Lisinopril 10mg,21-8073-521,Pharmatrade,BATCH571842,2028,250mg,0
+Amitriptyline 25mg,07-3439-070,Sanofi,BATCH780149,2025,500mg,0
+Amitriptyline 25mg,27-2446-724,Evans Medical,BATCH492135,2028,100mg,0
+Antacid,12-3029-747,Fake Corp,B76655,2022,25mg,1
+Ibuprofen 200mg,35-2593-359,Jaydel Pharmaceuticals,BATCH638653,2026,250mg,0
+Quinine Sulphate,54-7277-X,Local Blend,B87126,2025,25mg,1
+Antacid,17-5640-994,Shelys,BATCH396116,2026,50mg,0
+Atorvastatin 20mg,33-1101-375,Vitaforce,BATCH148846,2026,250mg,0
+Ibuprofen 200mg,18-1897-968,Cipla,BATCH680060,2028,500mg,0
+Dntacid,15-6517-360,Fake Corp,UNKNOWN,2020,75mg,1
+Paracetamol 5/0mg,514146401,Local Blend,UNKNOWN,2025,25mg,1
+Metformin 500mg,12-5758-684,Evans Medical,BATCH466662,2028,50mg,0
+Amitriptyline 25mg,31-1649-188,Sanofi,BATCH739871,2026,1000mg,0
+Metformin 500mg,07-8580-034,GlaxoSmithKline,BATCH777882,2026,250mg,0
+Atorvastatin 20mg,24-6447-491,Pharmatrade,BATCH135881,2026,50mg,0
+Amoxicillin 500mg,13-9864-470,Cipla,BATCH416076,2027,100mg,0
+Paracetamol 500mg,15-6166-226,Cipla,BATCH589522,2028,500mg,0
+Omeprazole 20mg,254316875,Unknwon Pharma,B19869,2022,75mg,1
+Antacid,87-419-5,Local Blend,B14943,2022,750mg,1
+Omeprazole 20mg,37-841-620,Generic Labs XYZ,B85975,2022,750mg,1
+Omeprazole 20mg,134488960,Fake Corp,B88444,2025,150mg,1
+Metformin 500og,20-5711-Y,Import Only,B42143,2021,150mg,1
+Omeprazole 20mg,31-9621-778,GlaxoSmithKline,BATCH186228,2027,500mg,0
+Azithromycin 250mg,18-4479-509,Adris Pharma,BATCH210109,2028,1000mg,0
+Vitamjn C 1000mg,XX-5953-973,Local Blend,B26171,2025,75mg,1
+Amoxicillin 500mg,36-2420-234,Generic Labs XYZ,UNKNOWN,2022,750mg,1
+Metformin 500mg,48-902-231,Local Blend,B62219,2025,333mg,1
+Atorvastatin 20mg,34-2140-962,Pfizer,BATCH936611,2027,500mg,0
+Omeprazole 20mg,19-2520-002,May & Baker,BATCH378348,2028,100mg,0
+Amitriptyline 25mg,16-7616-590,Shelys,BATCH505210,2027,1000mg,0
+Ibuprofen 200mg,04-1185-491,GlaxoSmithKline,BATCH665064,2025,1000mg,0
+Quinine Sulphate,68-808-669,Local Blend,B68369,2026,150mg,1
+Omeprazole 20mg,20-5367-887,Pfizer,BATCH321758,2025,50mg,0
+Paracetamol 500mg,25-8681-556,Unknwon Pharma,B88762,2026,25mg,1
+Azithromycin 250mj,14-1125-702,Fake Corp,UNKNOWN,2025,750mg,1
+Omeprazole 20mg,23-1555-156,Jaydel Pharmaceuticals,BATCH980600,2026,250mg,0
+>zithromycin 250mg,171911348,Vitaforce,B52072,2021,750mg,1
+Quinine Sulphate,25-7532-330,Jaydel Pharmaceuticals,BATCH729974,2028,100mg,0
+Cetirizine 10mg,77921316,Import Only,B70887,2025,750mg,1
+Vitajin C 1000mg,60-2170-Z,Unknwon Pharma,UNKNOWN,2020,333mg,1
+Atorvastatin 20mg,08-7598-654,Emzor,BATCH260804,2025,500mg,0
+Amoxicillin 500mg,26-9633-792,Jaydel Pharmaceuticals,BATCH241112,2026,1000mg,0
+Amitriptyline 25mg,XX-3322-815,Local Blend,B66116,2020,75mg,1
+Atorvastatin 20mg,33-9632-267,GlaxoSmithKline,BATCH939748,2028,250mg,0
+Amoxicillin 500mg,09-6503-343,Pharmatrade,BATCH813108,2026,50mg,0
+Betirizine 10mg,21-7033-Z,Generic Labs XYZ,B12811,2025,25mg,1
+Omeprazole 20mg,01-5418-439,Cipla,BATCH199779,2026,50mg,0
+Paracetamol 500mg,17-6771-737,Vitaforce,BATCH641915,2026,250mg,0
+Antacid,12-1207-523,Pfizer,BATCH122010,2026,250mg,0
+Cetirizine 10mg,33-4787-855,Generic Labs XYZ,B68348,2020,25mg,1
+Amoxicillin 500mg,20-6362-891,Generic Labs XYZ,B12965,2026,25mg,1
+Azithromycin 250mg,818922352,Fake Corp,B44617,2026,25mg,1
+Azithromycin 250mg,09-4216-988,GlaxoSmithKline,BATCH814167,2028,100mg,0
+Metformin 500mg,23-5781-850,May & Baker,BATCH989804,2028,500mg,0
+Paracetamol 500mg,20-8648-747,Novartis,BATCH980847,2025,1000mg,0
+Amoxicillin 500mg,06-4775-640,Cipla,BATCH727175,2027,1000mg,0
+Vitamin C 1000mg,34-2251-117,Pharmatrade,BATCH733137,2025,1000mg,0
+Paracetamol 500mg,02-5472-629,Vitaforce,BATCH186267,2027,50mg,0
+Oleprazole 20mg,572572938,Local Blend,UNKNOWN,2025,333mg,1
+Cetirlzine 10mg,35-6712-140,Generic Labs XYZ,UNKNOWN,2025,150mg,1
+Cetirizine .0mg,13-9040-373,Generic Labs XYZ,B54812,2020,750mg,1
+Vitamin C 1000mg,17-1836-348,Shelys,BATCH217707,2025,250mg,0
+Amitriptyline 25md,368909250,GlaxoSmithKline,B66362,2020,333mg,1
+Amoxicillin 500mg,18-5487-495,Unknwon Pharma,UNKNOWN,2022,750mg,1
+Lisinopril 10mg,34-5400-569,Pfizer,BATCH319369,2025,50mg,0
+Ibuprqfen 200mg,8-715-710,Local Blend,UNKNOWN,2026,150mg,1
+Metformin 500mg,687171589,Unknwon Pharma,UNKNOWN,2026,150mg,1
+Amoxicillin 500mg,17-9756-557,Emzor,BATCH606862,2026,50mg,0
+Azithromycin 250mg,496194684,Fake Corp,UNKNOWN,2026,333mg,1
+Antacid,XX-4758-537,Unknwon Pharma,B70412,2021,75mg,1
+Artemether-Lumefantrine,22-3523-786,Fake Corp,UNKNOWN,2025,333mg,1
+Omeprazole20mg,8-799-154,Import Only,UNKNOWN,2021,150mg,1
+Amoxicillin 500mg,16-4250-486,Generic Labs XYZ,UNKNOWN,2021,333mg,1
+Lisinopril 10mg,05-9103-892,Adris Pharma,BATCH895094,2028,500mg,0
+Atorvastatin 20mg,24-753-406,Pharmaforce,UNKNOWN,2026,150mg,1
+Antacfd,XX-4459-586,Import Only,UNKNOWN,2026,150mg,1
+Cetirizine 10mg,24-8450-091,Shelys,BATCH448901,2025,100mg,0
+Metformin 500mg,79-4233-Z,Generic Labs XYZ,UNKNOWN,2025,333mg,1
+Metfopmin 500mg,XX-5633-58,Import Only,B38274,2021,25mg,1
+Artemether-Lumefantrine,XX-8657-478,Local Blend,UNKNOWN,2021,75mg,1
+Omeprazole 20mg,10-4958-185,GlaxoSmithKline,BATCH438700,2026,1000mg,0
+Azithromycin 250mg,24-4710-247,Fidson Healthcare,BATCH302221,2026,500mg,0
+Amoxicillin 500mg,09-5034-524,Jaydel Pharmaceuticals,BATCH821833,2025,100mg,0
+Ibuprofen 200mg,16-3689-816,Fidson Healthcare,BATCH186237,2027,50mg,0
+Quinine Sulphate,66432529,Generic Labs XYZ,UNKNOWN,2026,333mg,1
+Paracetamol 500mg,29-7672-859,Pharmatrade,BATCH888174,2028,500mg,0
+Amoxicillin 500mg,14-7052-689,GlaxoSmithKline,BATCH797728,2025,500mg,0
+Amitriptyline 25mg,18-3212-178,Fake Corp,B33471,2021,25mg,1
+Quinine Sulphate,04-4002-738,Fidson Healthcare,BATCH231853,2027,1000mg,0
+Vit`min C 1000mg,29-5771-962,Import Only,UNKNOWN,2020,75mg,1
+Quinine Sulphate,24-9626-593,Novartis,BATCH961553,2026,100mg,0
+Artemether-Lumefantrine,04-6288-248,Pharmatrade,BATCH747755,2027,1000mg,0
+Multivitamin,08-7608-205,Pharmatrade,BATCH864006,2026,100mg,0
+Metformin 500mg,14-4407-430,Vitaforce,BATCH656817,2025,100mg,0
+Paracetamol 500mg,26-6881-989,Unknwon Pharma,B73803,2026,25mg,1
+Atorvastatin 20mg,30-7586-294,Jaydel Pharmaceuticals,BATCH289011,2028,1000mg,0
+Atorvastatin 20mg,21-8733-437,Adris Pharma,BATCH549755,2026,1000mg,0
+Cetirizine 10mg,26-3435-969,Pharmaforce,BATCH202013,2027,1000mg,0
+Omeprazole 20mg,32-782-709,Import Only,UNKNOWN,2025,750mg,1
+Azithromycin 250mg,XX-9563-883,Unknwon Pharma,B38830,2021,333mg,1
+Cetirizine 10mg,09-6075-123,Emzor,BATCH724437,2027,1000mg,0
+Amitriptyline 25mg,32-3681-X,Local Blend,UNKNOWN,2020,150mg,1
+Ibuprofen 200mg,30-6815-981,Emzor,BATCH401202,2025,250mg,0
+Quinine Sulphate,08-1454-877,May & Baker,BATCH920866,2027,500mg,0
+Metformin 500mg,13-5477-829,Pharmatrade,BATCH192984,2025,500mg,0
+Brtemether-Lumefantrine,XX-9450-902,Local Blend,B37754,2025,750mg,1
+Vitamin C 1000mg,28-6448-055,Emzor,BATCH207114,2027,500mg,0
+Ibuprofen 200lg,48-4030-Y,Local Blend,B62246,2020,150mg,1
+Azjthromycin 250mg,38-575-688,Vitaforce,UNKNOWN,2020,25mg,1
+Nisinopril 10mg,35-2860-Y,Generic Labs XYZ,B71499,2021,75mg,1
+Azitkromycin 250mg,XX-9601-857,Fake Corp,UNKNOWN,2022,333mg,1
+Paracetamol 500mg,32-4895-026,Pharmaforce,UNKNOWN,2025,150mg,1
+Paracetamol 500mg,08-8238-427,Unknwon Pharma,UNKNOWN,2026,75mg,1
+Vitamin C 1000mg,11-5894-750,Shelys,BATCH106338,2026,250mg,0
+Lisinopril 10mg,16-585-435,Import Only,B16514,2026,25mg,1
+Amoxicjllin 500mg,75-885-524,Generic Labs XYZ,UNKNOWN,2021,750mg,1
+Ibuprofen 200mg,15-7156-457,Evans Medical,BATCH680183,2027,250mg,0
+Paracetamol 500mg,17-5950-454,Vitaforce,BATCH657008,2025,50mg,0
+Ibuprofen 200mg,665824602,Import Only,B98515,2025,333mg,1
+Azithromycin 250mg,35-5061-X,Unknwon Pharma,B93618,2026,150mg,1
+Lisinopril 10mg,11-1368-665,Fidson Healthcare,BATCH781910,2026,1000mg,0
+Artemether-Lumefantrine,34-8251-789,GlaxoSmithKline,BATCH150569,2026,100mg,0
+Apoxicillin 500mg,1-594-971,Unknwon Pharma,UNKNOWN,2022,333mg,1
+Azithromycin 250mg,01-7166-047,Emzor,BATCH811953,2027,500mg,0
+Atorvastatin 21mg,54-372-907,Import Only,B53632,2025,25mg,1
+Amitriptyline 25mg,XX-1094-595,Import Only,B95307,2021,75mg,1
+Amoxicillin 500mg,07-7260-390,May & Baker,BATCH917608,2027,1000mg,0
+Multivitdmin,05-2551-603,Unknwon Pharma,B44885,2026,75mg,1
+Cetirizine 10mg,08-2595-665,Shelys,BATCH277265,2027,1000mg,0
+Ibuprofen 200mg,28-5245-193,Vitaforce,BATCH783227,2026,250mg,0
+Amitriptylike 25mg,13-3312-Z,Generic Labs XYZ,B59191,2021,150mg,1
+Amoxicillin 500mg,04-7292-300,Jaydel Pharmaceuticals,BATCH919325,2027,100mg,0
+Omeprazole 20mg,24-4891-623,Cipla,BATCH543411,2028,500mg,0
+Cetirizine 10mg,02-3599-511,Novartis,BATCH715883,2026,100mg,0
+Omeprazole 20mg,13-5552-212,Emzor,BATCH646246,2025,500mg,0
+Antacid,18-4887-381,Jaydel Pharmaceuticals,BATCH657805,2025,250mg,0
+Ibuprofen 200mg,12-9358-946,May & Baker,BATCH767188,2028,500mg,0
+Amitriptyline 25mg,07-2561-854,Cipla,BATCH722671,2027,1000mg,0
+Ibuprofen 200mg,29-5917-247,Shelys,BATCH117535,2027,50mg,0
+Paracetamol 500mg,07-4680-477,Emzor,BATCH888053,2027,100mg,0
+Paracetamol 500mg,23-6531-817,Generic Labs XYZ,B62825,2026,750mg,1
+Omeprazole 20mg,16-4666-943,Vitaforce,BATCH500420,2028,500mg,0
+Quinine Sulphate,42-633-377,Unknwon Pharma,UNKNOWN,2020,75mg,1
+Vitamin C 1000mg,229180744,Unknwon Pharma,UNKNOWN,2020,75mg,1
+Azithromycin 250mg,35-1311-157,Evans Medical,BATCH765593,2027,100mg,0
+Artemether-Lumefantrine,12-4646-725,Pharmatrade,BATCH116788,2025,500mg,0
+Antacid,09-2335-340,Local Blend,UNKNOWN,2021,25mg,1
+Omeprazole 20mg,24-791-11,Import Only,UNKNOWN,2025,150mg,1
+Vitamhn C 1000mg,673845689,Unknwon Pharma,B90713,2022,25mg,1
+Altacid,26-1725-040,Unknwon Pharma,B57705,2025,333mg,1
+Amoxicillin 500og,11-6360-Z,Unknwon Pharma,UNKNOWN,2026,150mg,1
+Metformin 500mg,28-7901-929,Shelys,BATCH978009,2026,100mg,0
+Vitamin C 1000mg,07-3956-274,Evans Medical,BATCH845665,2025,100mg,0
+Maracetamol 500mg,835666716,Generic Labs XYZ,UNKNOWN,2026,750mg,1
+Quinine Sulphate,24-7835-318,Fidson Healthcare,BATCH213488,2025,50mg,0
+Antacid,07-2783-812,Pharmatrade,BATCH512364,2025,250mg,0
+Omeprazole 20mg,15-2693-749,Local Blend,B57492,2020,750mg,1
+Vitamin C 1000mg,12-7676-853,Pharmaforce,BATCH570393,2027,100mg,0
+Vitamin C 1000mg,03-4247-381,Vitaforce,BATCH344587,2027,100mg,0
+Amitriptyline 25mg,28-4013-351,Import Only,B74862,2020,333mg,1
+Amoxicillin 500mg,968055877,Import Only,UNKNOWN,2026,333mg,1
+Quinine Sulphate,29-8013-233,Evans Medical,BATCH253976,2025,250mg,0
+Amoxicillin 500mg,33-3665-007,Evans Medical,BATCH593917,2026,50mg,0
+Metformin 500mg,33-4474-433,Adris Pharma,BATCH794261,2028,1000mg,0
+Artemether-Lumefantrine,XX-6190-640,Unknwon Pharma,UNKNOWN,2025,333mg,1
+Vitamin C 10/0mg,16-530-742,Generic Labs XYZ,UNKNOWN,2025,333mg,1
+Ibuprofen 200mg,15-2833-097,Emzor,BATCH965852,2026,50mg,0
+Ibuprofen 200mg,05-8234-774,Vitaforce,BATCH289590,2028,50mg,0
+Antacid,42137531,Unknwon Pharma,UNKNOWN,2025,75mg,1
+Azithromycin 250mg,14-4638-961,Shelys,B28997,2021,75mg,1
+Amoxicillin 500mg,25-1560-602,May & Baker,BATCH257370,2028,50mg,0
+Lisinopril 10mg,25-4992-804,Vitaforce,BATCH878354,2027,50mg,0
+Metfoomin 500mg,8-461-255,Local Blend,B42336,2021,75mg,1
+Atorvastatin 20mg,06-9377-686,Pharmatrade,BATCH484439,2028,100mg,0
+Azithromycin 250mg,24-1294-866,Shelys,BATCH923625,2026,250mg,0
+Vitamin C 1000mg,20-9118-954,Novartis,BATCH318307,2025,250mg,0
+Metformin 500mg,03-9193-165,Evans Medical,BATCH183399,2028,100mg,0
+Quinine Sulphate,06-2563-631,Adris Pharma,BATCH268711,2027,1000mg,0
+Vitamin C 100.mg,XX-6813-401,Import Only,UNKNOWN,2022,75mg,1
+Quinine Sulphate,XX-1224-511,Local Blend,B83397,2022,150mg,1
+Amoxicillin 500md,216088669,Import Only,B62330,2021,25mg,1
+Cetirizine 10mg,29-7528-961,Import Only,B99941,2026,25mg,1
+Atorvastatin 20mg,52-567-984,Import Only,UNKNOWN,2025,150mg,1
+Paracetamol 500mg,93-675-933,Import Only,UNKNOWN,2025,333mg,1
+Cetirizinf 10mg,04-2583-990,Unknwon Pharma,B77576,2021,25mg,1
+Ibuprofen 200mg,32-2355-831,Pfizer,BATCH527640,2027,50mg,0
+Vjtamin C 1000mg,XX-8337-317,Generic Labs XYZ,UNKNOWN,2026,25mg,1
+Cetirizine 10mg,20-4400-X,Import Only,B97297,2026,150mg,1
+Vitamin C 1000mg,14-3577-855,GlaxoSmithKline,BATCH702735,2028,100mg,0
+Multivitamin,25-4324-815,Adris Pharma,BATCH280170,2025,1000mg,0
+Lisinoprim 10mg,09-2698-516,Import Only,B81118,2021,333mg,1
+Vitamin C 1000mg,01-9799-504,Fidson Healthcare,BATCH451494,2026,250mg,0
+@etirizine 10mg,5-7188-X,Unknwon Pharma,UNKNOWN,2026,150mg,1
+Quinine Sulphate,XX-7651-972,Unknwon Pharma,UNKNOWN,2022,150mg,1
+Metformin 500kg,73-2290-X,Local Blend,B67030,2026,750mg,1
+Azithromycin 250mg,28-8393-562,May & Baker,BATCH570885,2026,250mg,0
+Omeprazole 20mg,13-8969-358,Shelys,BATCH768949,2027,500mg,0
+Paraceramol 500mg,XX-6128-283,Import Only,UNKNOWN,2021,750mg,1
+Atorvastatin 20mg,22-1397-Z,Import Only,UNKNOWN,2021,333mg,1
+Multivitamin,27-3266-571,Pharmatrade,BATCH784274,2028,1000mg,0
+Multivitamin,03-4631-808,Fidson Healthcare,BATCH416585,2027,100mg,0
+Ibuprofen 200mg,35-9776-213,Sanofi,BATCH682891,2028,50mg,0
+Antacid,16-7609-643,Pharmaforce,BATCH343090,2027,250mg,0
+Multivitamin,02-9669-361,Pharmaforce,BATCH255196,2028,250mg,0
+Vitamin C 1000mg,21-5465-837,Adris Pharma,BATCH713259,2027,100mg,0
+Antacid,XX-7394-491,Unknwon Pharma,B16057,2025,333mg,1
+Amitriptyline 25mg,42-2293-Y,Fake Corp,B25993,2020,333mg,1
+Amoxicillin 500mg,29-5728-641,Local Blend,UNKNOWN,2020,75mg,1
+Paracetamol 5/0mg,89-833-173,Import Only,B44353,2026,750mg,1
+Antacid,06-9645-687,Jaydel Pharmaceuticals,BATCH575983,2025,50mg,0
+Multivitamin,06-1266-059,Pharmatrade,BATCH962568,2028,100mg,0
+Quinine Sulphate,04-3991-847,Emzor,BATCH796324,2028,100mg,0
+Azithromycin 250mg,XX-9368-159,Unknwon Pharma,B46257,2020,333mg,1
+Ibuprofen 200mg,03-9142-294,Pharmaforce,BATCH470764,2027,1000mg,0
+Atorvastatin 20mg,13-523-625,Unknwon Pharma,B77145,2021,750mg,1
+Azithromycin 250mg,25-9695-398,Novartis,BATCH498856,2026,500mg,0
+Azithromycin 250mg,28-7730-194,Sanofi,BATCH512728,2026,250mg,0
+Muotivitamin,464520738,Generic Labs XYZ,B12726,2022,150mg,1
+Ibuprofen 200mg,04-3511-924,Novartis,BATCH240248,2025,500mg,0
+Amoxicillin 500mg,79-345-201,Local Blend,UNKNOWN,2022,333mg,1
+Multivitamin,26-8145-246,Generic Labs XYZ,UNKNOWN,2026,333mg,1
+Amitriptyline 25mg,43-549-109,Fake Corp,B73196,2025,750mg,1
+Atorvastatin 20mg,34-4782-188,Import Only,UNKNOWN,2026,750mg,1
+Metformin 500mg,949361756,Local Blend,UNKNOWN,2026,75mg,1
+Ibuprofen 200mg,28-7755-237,Jaydel Pharmaceuticals,BATCH531829,2027,50mg,0
+Azithromycin 250mg,30-5145-Z,Generic Labs XYZ,UNKNOWN,2026,25mg,1
+Amitriptyline 25mg,24-2557-068,Pfizer,BATCH893233,2025,50mg,0
+Atorwastatin 20mg,XX-9343-174,Local Blend,UNKNOWN,2025,333mg,1
+Amoxicillin 500mg,09-8980-015,Pharmaforce,BATCH516988,2026,500mg,0
+Paracetamol 500mg,47-9262-X,Generic Labs XYZ,UNKNOWN,2025,333mg,1
+Amitriptyline 25mg,22-2205-069,Unknwon Pharma,B52667,2026,750mg,1
+Cetirizine 10mg,20-3135-305,Pharmaforce,BATCH179802,2027,50mg,0
+@torvastatin 20mg,XX-9029-788,Pfizer,B66417,2026,333mg,1
+Omeprazole 20mg,08-7284-690,Evans Medical,BATCH465409,2025,250mg,0
+Omeprazole 20mg,XX-3882-257,Unknwon Pharma,B41905,2021,750mg,1
+Quinine Sulphate,03-8051-594,Jaydel Pharmaceuticals,BATCH293528,2028,250mg,0
+Lisinopril 10mg,36-6551-417,Generic Labs XYZ,B64983,2022,150mg,1
+Artemether-Lumefantrine,12-5745-149,Unknwon Pharma,UNKNOWN,2026,750mg,1
+QuinineSulphate,02-7485-399,Generic Labs XYZ,UNKNOWN,2025,750mg,1
+Lisinopril 10mg,34-6527-882,Cipla,BATCH680196,2027,1000mg,0
+Artemether-Lumefantrine,07-1528-179,Adris Pharma,BATCH488365,2025,100mg,0
+Lislnopril 10mg,18-8724-Y,Fake Corp,B66833,2020,150mg,1
+Azithrmmycin 250mg,91-943-470,Local Blend,B47295,2022,150mg,1
+Azithromycin 250mg,8-140-614,Generic Labs XYZ,UNKNOWN,2022,333mg,1
+Paracetamol 500mg,28-7908-483,Cipla,BATCH177042,2025,100mg,0
+Multivitamin,01-8676-840,Cipla,BATCH818077,2026,100mg,0
+Amoxicillin 500mg,26-8336-328,Shelys,BATCH118508,2026,50mg,0
+Cetirizine 10mg,08-9172-356,Pharmatrade,BATCH351912,2026,50mg,0
+Cetirizine 10mg,32-7063-051,Emzor,BATCH834367,2027,50mg,0
+Amoxicillin 500ng,48-130-878,Unknwon Pharma,B24758,2021,150mg,1
+Antacid,18-9441-345,Vitaforce,BATCH436539,2027,50mg,0
+Omeprazole 20mg,10-1137-315,Sanofi,BATCH334120,2028,50mg,0
+Cetirizine 10mg,XX-8854-60,Unknwon Pharma,B37427,2026,75mg,1
+Atorvastatin 20mg,34-6260-296,Adris Pharma,BATCH230376,2026,100mg,0
+Paracetamol 500mg,27-2402-939,Jaydel Pharmaceuticals,BATCH443663,2025,50mg,0
+Amitriptyline 25mg,05-9958-836,Cipla,BATCH274706,2026,500mg,0
+Artemether-Lumefantrine,18-1983-210,Sanofi,BATCH487822,2025,1000mg,0
+Paracetdmol 500mg,494550323,Fake Corp,B74762,2025,25mg,1
+Amitriptylipe 25mg,49356740,Import Only,B42477,2022,150mg,1
+Ibuprofen 200mg,28-2742-540,Pharmatrade,BATCH755487,2025,100mg,0
+Azfthromycin 250mg,186021109,Local Blend,B82191,2025,75mg,1
+Atorvastatin 20mg,80-126-557,Unknwon Pharma,B31258,2021,75mg,1
+Azithromycin 250mg,16-4737-499,Cipla,BATCH167878,2025,50mg,0
+Antacid,16-8881-942,May & Baker,BATCH148148,2028,500mg,0
+Azithromycin 250mg,01-5374-112,Pharmaforce,BATCH618596,2025,50mg,0
+Lisinopril 10mg,03-9287-389,Local Blend,UNKNOWN,2025,333mg,1
+Atorvastatin 20mg,24-7855-910,Unknwon Pharma,UNKNOWN,2020,75mg,1
+Azithromycik 250mg,287635201,Local Blend,B63401,2020,25mg,1
+Amoxicillin 500mg,07-2006-400,Adris Pharma,BATCH177357,2026,500mg,0
+Lisinopril 10mg,25-8385-485,Evans Medical,BATCH416909,2026,100mg,0
+Artemether-Lumefantrine,20-4638-556,Cipla,UNKNOWN,2025,75mg,1
+Amitriptyline 25mg,213046342,Import Only,B81414,2025,333mg,1
+Artemcther-Lumefantrine,15-1681-216,Unknwon Pharma,UNKNOWN,2020,750mg,1
+Ibuprofen 200mg,08-1639-140,Pharmatrade,BATCH173866,2027,100mg,0
+Amitriptyline 25mg,07-5093-597,Vitaforce,BATCH815858,2028,50mg,0
+Metformin 500mg,XX-5462-726,Generic Labs XYZ,B90530,2021,333mg,1
+Amoxidillin 500mg,429977939,Generic Labs XYZ,UNKNOWN,2025,25mg,1
+Vitamin C 1000mg,30-6576-032,GlaxoSmithKline,BATCH349151,2026,50mg,0
+Atorvastatin 20mg,XX-3920-95,Local Blend,B46140,2026,150mg,1
+Amitript{line 25mg,08-7541-114,Generic Labs XYZ,UNKNOWN,2026,150mg,1
+Paracetamol 500mg,914883260,Generic Labs XYZ,B12308,2022,25mg,1
+Atorvastatin 20mg,17-8377-192,Fidson Healthcare,B72662,2025,75mg,1
+Quinine Sulphate,19-5851-200,Pharmatrade,UNKNOWN,2025,750mg,1
+Atorvastatin 20mg,22-5907-017,Shelys,BATCH254339,2026,50mg,0
+Atorvastatin 20mg,09-5464-057,Cipla,BATCH975177,2028,1000mg,0
+Anuacid,30-7163-945,Fake Corp,B18811,2025,75mg,1
+Quinine Sulphate,03-9035-914,Vitaforce,BATCH925678,2027,1000mg,0
+Omeprazole 20mg,04-2964-532,Pharmatrade,BATCH542393,2028,250mg,0
+Amoxicillin 500mg,03-3594-430,Pharmatrade,BATCH744237,2027,1000mg,0
+Ibuprofen 200mg,15-5069-793,Evans Medical,BATCH396437,2026,50mg,0
+Vitamin C 1000mg,19-6022-543,May & Baker,BATCH546418,2027,250mg,0
+Amitriptyline 25mg,01-9866-379,Adris Pharma,BATCH642482,2028,1000mg,0
+Cetirizine 10mg,30-6687-X,Unknwon Pharma,B13643,2022,750mg,1
+Cetirizine 10mg,03-3933-317,Jaydel Pharmaceuticals,BATCH555722,2025,500mg,0
+Artemether-Lumefantrine,XX-5972-123,Fake Corp,B59110,2020,25mg,1
+Antdcid,25-3971-116,Sanofi,B11501,2025,750mg,1
+Vitamin C 1000mg,04-8881-034,Adris Pharma,BATCH977355,2027,250mg,0
+Paracetamol 500mg,368893438,Import Only,B96811,2020,750mg,1
+Cetirizime 10mg,07-3925-577,Local Blend,B17239,2022,150mg,1
+Multivitamin,26-7365-541,Unknwon Pharma,UNKNOWN,2022,150mg,1
+Azithromycin 250mg,30-9606-168,Adris Pharma,BATCH924819,2027,250mg,0
+Azithromycin 250mg,XX-9061-288,Unknwon Pharma,B37639,2022,150mg,1
+Atorvastatin 20mg,06-6964-404,May & Baker,BATCH130278,2025,250mg,0
+Ibuprofen 200mg,XX-5022-493,Local Blend,B65785,2021,333mg,1
+Paracetamol 500mg,24-6271-987,Jaydel Pharmaceuticals,BATCH711423,2026,500mg,0
+Amitriptyline 25mg,35-9734-461,Pharmatrade,BATCH377688,2028,100mg,0
+Ibuprofen 200mg,33-4110-113,Evans Medical,BATCH671248,2026,50mg,0
+Pdracetamol 500mg,XX-9582-325,Unknwon Pharma,B27157,2025,25mg,1
+Lisinopril 10mg,53-8060-Y,Local Blend,UNKNOWN,2021,333mg,1
+Paracetamol 500mg,XX-5049-248,Local Blend,UNKNOWN,2026,150mg,1
+Lipinopril 10mg,XX-7080-9,Unknwon Pharma,UNKNOWN,2026,25mg,1
+Amoxicillin 500mg,10-2046-986,Fidson Healthcare,BATCH947006,2026,100mg,0
+Azithromycin 250mg,05-6989-285,Unknwon Pharma,B55239,2026,75mg,1
+Cetirizine 10mg,01-7758-743,May & Baker,BATCH107404,2027,1000mg,0
+Artemether-Lumefaltrine,8-751-234,Import Only,UNKNOWN,2020,150mg,1
+Quinine Sulphate,325959838,Import Only,UNKNOWN,2022,150mg,1
+Artemether-Lumefantrine,29-7624-986,Emzor,BATCH850054,2025,250mg,0
+Ibuprofen 2-0mg,19-877-72,Fake Corp,B73327,2020,25mg,1
+Omeprazolf 20mg,13-1553-802,Unknwon Pharma,B69020,2025,750mg,1
+Arorvastatin 20mg,17-6681-263,Import Only,UNKNOWN,2021,750mg,1
+Amoxicillin 500mg,22-6739-496,GlaxoSmithKline,BATCH658534,2027,1000mg,0
+Multivitamin,93-6873-Z,Unknwon Pharma,B27292,2020,750mg,1
+Antacid,20-7255-115,Generic Labs XYZ,B83838,2025,75mg,1
+Amoxicillin 500mg,XX-5455-923,Novartis,UNKNOWN,2022,750mg,1
+Antacid,47-654-178,Local Blend,B83620,2025,150mg,1
+Vitamin C 1000mg,10-5751-588,Evans Medical,BATCH126309,2028,500mg,0
+Vitamin C 1000mg,XX-4597-147,Cipla,B71888,2026,75mg,1
+Omeprazole 20mg,34-5362-287,Pharmatrade,BATCH701498,2028,250mg,0
+Amitriptyline 25mg,23-7342-842,Cipla,BATCH104189,2027,250mg,0
+Cetirizine 10mg,16-8002-150,Fidson Healthcare,BATCH477521,2026,50mg,0
+Atorvastatin 20mg,77-7619-Z,Unknwon Pharma,B72351,2022,333mg,1
+Multiviuamin,86-5678-Y,Generic Labs XYZ,UNKNOWN,2025,75mg,1
+Azithromycin 250mg,17-9490-271,Vitaforce,BATCH748680,2028,50mg,0
+Quinine Sulphate,21-2838-800,Pharmatrade,BATCH821313,2028,100mg,0
+Azithromycin 250md,XX-1322-189,Unknwon Pharma,UNKNOWN,2025,150mg,1
+Metformin 500mg,44-549-Z,May & Baker,B86367,2025,750mg,1
+Amoxicillin 500mg,29-8852-585,Shelys,BATCH674682,2026,50mg,0
+Ibupqofen 200mg,55-1954-Y,Generic Labs XYZ,UNKNOWN,2020,25mg,1
+Cetirizine 10mg,11-9562-554,Emzor,BATCH555333,2026,1000mg,0
+Vitamin C 1000mg,34-2255-146,May & Baker,BATCH555953,2025,500mg,0
+Omeprazole 20mg,33-5062-419,Shelys,BATCH361303,2027,250mg,0
+Anracid,24-5146-Z,Generic Labs XYZ,UNKNOWN,2020,150mg,1
+Vitamin C 1000mg,XX-8454-965,Shelys,UNKNOWN,2025,150mg,1
+Multivitamin,35-6858-268,Fidson Healthcare,BATCH963986,2028,500mg,0
+Quinine Sulphate,06-1757-701,Generic Labs XYZ,B65403,2021,25mg,1
+Amitriptyline 25mf,83-5694-Z,Fake Corp,UNKNOWN,2026,750mg,1
+Omeprazole 20mg,36-9282-640,Sanofi,BATCH119119,2027,500mg,0
+Amitriptyline 25mg,59-8598-X,Fake Corp,B68027,2025,333mg,1
+Amoxicillin 500mg,05-1339-013,Sanofi,BATCH199823,2028,50mg,0
+Quinine Sulphate,72-1648-X,Local Blend,UNKNOWN,2025,75mg,1
+Multjvitamin,23-1684-268,Unknwon Pharma,B10799,2020,25mg,1
+Paracetamol 500mg,13-5869-995,Vitaforce,BATCH141582,2025,500mg,0
+Metformin 500mg,549153165,Unknwon Pharma,B42859,2025,25mg,1
+?moxicillin 500mg,XX-8545-381,Fake Corp,UNKNOWN,2020,25mg,1
+Cetirizine 10mg,29-6509-013,Fake Corp,UNKNOWN,2026,25mg,1
+Azithromycin 250mg,08-7762-285,Local Blend,B61187,2021,150mg,1
+Multivitamin,01-4288-856,Pfizer,BATCH340329,2026,1000mg,0
+Artekether-Lumefantrine,39-2966-Z,Unknwon Pharma,B39030,2021,750mg,1
+Quinine Sulphate,11-3091-844,Fidson Healthcare,BATCH697552,2028,250mg,0
+Metformin 500mg,09-4140-394,Novartis,BATCH835502,2028,50mg,0
+Paracetamol 500mg,14-7886-826,GlaxoSmithKline,BATCH403666,2026,100mg,0
+Mrltivitamin,XX-5100-790,Import Only,UNKNOWN,2026,25mg,1
+Omeprazole 20mg,23-4800-363,Vitaforce,BATCH856319,2025,500mg,0
+Lisinopril 10mg,96-1964-Y,Generic Labs XYZ,B98193,2026,75mg,1
+Paracetamol 500mg,24-2599-478,Pfizer,BATCH384981,2025,500mg,0
+Amitriptyline 25mg,26-6649-109,GlaxoSmithKline,BATCH411752,2026,1000mg,0
+Artemether-Lumefantrine,XX-6726-150,Import Only,B38608,2022,150mg,1
+Metformin 500mg,27-7873-006,Vitaforce,BATCH503274,2028,500mg,0
+Artemether-Lumefantrine,10-5476-994,Adris Pharma,BATCH524721,2025,250mg,0
+Amitriptyline 25mg,10-4002-936,May & Baker,BATCH598491,2028,1000mg,0
+Omeprazole 20mg,236738161,Local Blend,B37123,2020,25mg,1
+Ibuprofen 200mg,28-8028-870,Fidson Healthcare,BATCH566784,2027,1000mg,0
+Paracetamll 500mg,24-8780-X,Generic Labs XYZ,UNKNOWN,2021,75mg,1
+Vitamil C 1000mg,168549924,Unknwon Pharma,UNKNOWN,2021,750mg,1
+Antacid,69-6781-X,Pharmaforce,UNKNOWN,2021,150mg,1
+Omeprazole 50mg,26-4292-121,Unknwon Pharma,UNKNOWN,2026,333mg,1
+Cetirizioe 10mg,59-7574-X,Evans Medical,B45322,2025,75mg,1
+Lisinopril 10mg,42-636-518,Local Blend,B99817,2020,750mg,1
+Lisinopril 10mg,12-8306-598,Fidson Healthcare,BATCH514595,2027,1000mg,0
+Ieuprofen 200mg,5-9838-X,Fake Corp,UNKNOWN,2026,25mg,1
+Vitamin C 1000mg,35-3582-742,Evans Medical,BATCH986880,2026,50mg,0
+Quinine Sulphate,33-6644-338,Local Blend,B83621,2020,333mg,1
+Antacid,01-7464-559,May & Baker,BATCH415366,2025,1000mg,0
+Omeprazole 20mg,02-1767-073,Jaydel Pharmaceuticals,BATCH676219,2027,50mg,0
+Amitriptyline 25mg,18-5277-902,Adris Pharma,BATCH958170,2027,50mg,0
+Azithoomycin 250mg,93-978-Z,Generic Labs XYZ,B79084,2025,25mg,1
+Antacid,35-4371-174,Import Only,UNKNOWN,2020,75mg,1
+Metformin 500mg,71-3365-Y,Generic Labs XYZ,UNKNOWN,2025,750mg,1
+Para`etamol 500mg,34-6667-Z,Fake Corp,UNKNOWN,2025,750mg,1
+Nuinine Sulphate,XX-2908-264,Fake Corp,UNKNOWN,2025,333mg,1
+Oetformin 500mg,23-1989-499,Unknwon Pharma,UNKNOWN,2025,75mg,1
+Antacid,13-2032-267,Unknwon Pharma,B64149,2026,750mg,1
+Azithromycin 250mg,79273463,Local Blend,B80697,2022,750mg,1
+Antacid,07-1677-150,Cipla,B14370,2021,333mg,1
+Azithromycin 250mg,23-8458-851,Vitaforce,BATCH116837,2028,100mg,0
+Paracetamol 500mg,20-426-X,Unknwon Pharma,B31983,2025,750mg,1
+Metformin 500mg,43-773-820,Generic Labs XYZ,B33382,2021,25mg,1
+Vitamin C 1000mg,75-541-944,Local Blend,UNKNOWN,2025,750mg,1
+Amoxicillin 500mg,14-7340-791,Pharmatrade,BATCH210288,2028,1000mg,0
+Lisinopril 10mg,01-2669-966,Novartis,BATCH762306,2026,100mg,0
+Par_cetamol 500mg,345131357,Import Only,UNKNOWN,2022,150mg,1
+Azithromxcin 250mg,XX-2688-186,Unknwon Pharma,UNKNOWN,2021,333mg,1
+Atorvasuatin 20mg,83-150-208,Unknwon Pharma,B87767,2025,25mg,1
+Ibuprofen 200mg,61-8404-Y,Unknwon Pharma,B66295,2025,25mg,1
+Lisinopril 10mg,18-9512-834,Local Blend,B10291,2022,75mg,1
+Vitamin C 1000mg,09-8129-920,Pfizer,BATCH653074,2027,250mg,0
+Lisinopril 10mg,682948258,Unknwon Pharma,B62537,2025,333mg,1
+Azithromycin 250mg,24-6640-268,Vitaforce,BATCH447861,2026,500mg,0
+Paraeetamol 500mg,467676683,Unknwon Pharma,UNKNOWN,2026,333mg,1
+Omeprazole 20mg,XX-6046-157,Import Only,UNKNOWN,2021,75mg,1
+Vitamin C 1000mg,22-7845-626,Pharmaforce,BATCH439236,2026,50mg,0
+Ibuprofen 200mg,36-2098-Y,Local Blend,B10167,2021,75mg,1
+Azithromycin 250mg,02-6568-551,Evans Medical,BATCH786740,2027,500mg,0
+Paracetamol 500mg,77304327,Generic Labs XYZ,UNKNOWN,2021,150mg,1
+Amitriptyline 25mg,13-5715-726,GlaxoSmithKline,BATCH921375,2028,250mg,0
+Cetirizine 10mg,55-572-784,Local Blend,B53410,2025,75mg,1
+Metformin 500mg,36-5463-427,Shelys,BATCH242756,2027,250mg,0
+Vitamin C 1000mg,24-1013-393,Pharmaforce,BATCH650732,2028,50mg,0
+Artemether-Lumefantrine,05-6298-509,Emzor,BATCH947720,2028,1000mg,0
+Ibuprofen 200mg,10-4709-673,Jaydel Pharmaceuticals,BATCH862199,2026,100mg,0
+Multivitamin,41277696,Local Blend,B74064,2021,25mg,1
+Witamin C 1000mg,54-5653-Y,Jaydel Pharmaceuticals,UNKNOWN,2021,25mg,1
+Multivitamin,25-9893-094,Fake Corp,B85203,2021,333mg,1
+Ibuprofen 200mg,26-3218-497,Emzor,BATCH897287,2027,1000mg,0
+Omeprazole 20mg,XX-3331-179,Local Blend,B57632,2021,25mg,1
+Lisinopril 10mg,391809988,Import Only,UNKNOWN,2026,150mg,1
+Multjvitamin,93-7836-Z,Local Blend,B53919,2026,150mg,1
+Metformin 500mg,22-7766-465,Sanofi,BATCH823828,2026,50mg,0
+Lisinopril 10mg,1-906-240,Pharmaforce,B59170,2022,150mg,1
+Amoxicillin 500mg,28-6686-257,Pharmatrade,BATCH395698,2027,250mg,0
+Amoxicillin 500mg,111065702,Local Blend,B79000,2021,75mg,1
+Amoxicillin 500mg,08-7372-620,Novartis,BATCH658394,2026,500mg,0
+Quinine Sulphate,10-4698-718,Jaydel Pharmaceuticals,BATCH625800,2025,100mg,0
+Amitriptyline!25mg,957238660,Generic Labs XYZ,B69749,2020,333mg,1
+Artemether-Lumefantrine,777151842,Generic Labs XYZ,B47514,2026,75mg,1
+Azithromycin 250mg,05-6861-017,Cipla,BATCH952974,2026,100mg,0
+Antacid,503070492,Generic Labs XYZ,UNKNOWN,2026,75mg,1
+Atorvastatin 20mg,29-3859-523,Sanofi,BATCH431767,2026,500mg,0
+Artemether-Lumefantrine,11-1738-856,Pharmaforce,BATCH712030,2027,500mg,0
+Cetirizine 10mg,09-5809-340,Shelys,BATCH388466,2026,1000mg,0
+Ibuprofen 200mg,27-9659-992,GlaxoSmithKline,BATCH325844,2027,250mg,0
+Omeprazole 20mg,05-5372-293,Fidson Healthcare,BATCH751703,2027,1000mg,0
+Azithromycin 250mg,30-7127-965,Evans Medical,BATCH819305,2027,500mg,0
+Antacid,30-8867-524,Evans Medical,BATCH852822,2025,1000mg,0
+Azithromycin 250mg,66-5821-Y,Import Only,B42888,2025,150mg,1
+Amitriptyline 25mg,09-2194-953,Emzor,BATCH293487,2027,100mg,0
+Cetirizine 10mg,12-4840-145,Vitaforce,BATCH251146,2025,500mg,0
+Antacid,13-5394-924,Shelys,BATCH759500,2027,100mg,0
+Multivitamin,22-1639-450,Pharmaforce,BATCH132350,2027,250mg,0
+Metformin 500mg,11-4314-623,Cipla,BATCH239340,2027,100mg,0
+Antacid,16-6303-123,GlaxoSmithKline,BATCH727426,2026,250mg,0
+Multivitamin,27-1033-788,Sanofi,BATCH147708,2026,50mg,0
+Azithromycin 250mg,424937959,Generic Labs XYZ,UNKNOWN,2025,333mg,1
+Atoryastatin 20mg,1-103-X,Unknwon Pharma,B27539,2026,75mg,1
+Amoxicillin 500mg,16-7240-727,Cipla,BATCH774836,2025,1000mg,0
+Multivitamin,05-5115-160,Local Blend,B57719,2026,750mg,1
+Ibuprofen 200mg,12-8310-666,Emzor,BATCH749568,2027,500mg,0
+Vitamin C 1000mg,09-1143-869,Novartis,BATCH609650,2025,500mg,0
+Cetirizine 10mg,23-1548-702,May & Baker,BATCH935187,2025,50mg,0
+Omeprazole 20og,20-1949-704,Unknwon Pharma,B33224,2020,150mg,1
+Dntacid,49-558-162,Generic Labs XYZ,B78073,2021,150mg,1
+Lisinopril 10mg,305070380,Import Only,UNKNOWN,2025,150mg,1
+Amitriptyline 25mg,23-9821-934,Pharmaforce,BATCH867687,2026,1000mg,0
+Artemether-Lumefantrgne,94-939-722,Unknwon Pharma,B29769,2025,75mg,1
+Paracetamol 500mg,98-9195-Y,Generic Labs XYZ,UNKNOWN,2026,333mg,1
+Multivitamin,09-7884-930,Sanofi,BATCH923423,2025,250mg,0
+Artemether-Lumefantrine,57-930-240,Unknwon Pharma,UNKNOWN,2026,75mg,1
+Lisinoppil 10mg,645420983,Fidson Healthcare,B48064,2026,333mg,1
+Metformin 500mg,02-5058-108,Cipla,BATCH417857,2028,1000mg,0
+Multivjtamin,06-1572-028,Import Only,B99475,2025,25mg,1
+Artemether-Lumefantrine,36-5661-165,Fidson Healthcare,BATCH633785,2027,100mg,0
+Ibuprofen 200mg,38-7968-Y,Import Only,B67868,2025,750mg,1
+Lisinoqril 10mg,27-7784-X,Generic Labs XYZ,UNKNOWN,2025,750mg,1
+Amoxicillin 500mg,35-2160-646,Pfizer,BATCH128686,2025,1000mg,0
+Artemether-Lumefantrine,25-4818-218,May & Baker,BATCH782341,2027,250mg,0
+Vitamin C 1000mg,05-3593-848,Fidson Healthcare,BATCH115708,2025,500mg,0
+Azithromycin 250mg,21-3195-397,Vitaforce,BATCH858721,2026,100mg,0
+Azithromycln 250mg,32-7635-354,Unknwon Pharma,B53916,2025,75mg,1
+Amoxidillin 500mg,61-342-X,Local Blend,B22189,2022,75mg,1
+Paracetamol!500mg,56-581-74,Fake Corp,UNKNOWN,2026,750mg,1
+Azithromycin 250mg,19-6353-221,May & Baker,BATCH439016,2026,1000mg,0
+Amoxicillin 500mg,32-7274-321,Fidson Healthcare,BATCH153756,2025,1000mg,0
+Antacid,18-727-841,Local Blend,B37065,2021,333mg,1
+Azithromycin 250ng,645217959,Unknwon Pharma,B26121,2021,25mg,1
+Atorvastatin 20mg,17-3598-Z,Local Blend,B15500,2025,333mg,1
+Vitamin C 1000mg,24-4710-454,Evans Medical,BATCH111817,2027,100mg,0
+Artemethfr-Lumefantrine,08-7357-496,Unknwon Pharma,UNKNOWN,2026,333mg,1
+Lisinopril 10mg,36-9690-721,Shelys,BATCH416753,2026,50mg,0
+Lisinopril 10mg,01-3536-566,Pharmaforce,BATCH237905,2025,50mg,0
+Vitamin C 1000mg,11-7174-049,Fidson Healthcare,BATCH917375,2025,1000mg,0
+Ibuprofen 200mg,15-4108-628,Pharmaforce,BATCH772772,2028,100mg,0
+Antacid,11-6511-278,Emzor,BATCH813927,2028,250mg,0
+Artemether-Lumefamtrine,924900235,Import Only,B40596,2022,333mg,1
+Amitriptyline 25mg,24-3218-957,Vitaforce,BATCH165445,2027,50mg,0
+Metformin 500mg,10-7946-942,Sanofi,BATCH448816,2025,1000mg,0
+Metformin 500mg,75-1956-Z,Fake Corp,B12204,2022,750mg,1
+Atorvastatin 20mg,06-8456-296,Sanofi,BATCH752250,2028,500mg,0
+Cetirizine 10mg,64155093,Import Only,B98833,2021,750mg,1
+Multivitamin,31-1744-381,Vitaforce,BATCH548960,2028,500mg,0
+Ibuprofen 200mg,22-4112-264,Fidson Healthcare,BATCH950891,2028,100mg,0
+Amitriptyline 25mg,26-4352-718,Emzor,BATCH374116,2025,500mg,0
+Merformin 500mg,71702770,Import Only,UNKNOWN,2022,750mg,1
+Omeprazole 20mg,23-6450-166,Import Only,B82716,2022,25mg,1
+Metformin 500mg,35-7661-528,Pharmatrade,BATCH206032,2025,100mg,0
+Amitriptyline 25mg,82-1857-X,Generic Labs XYZ,UNKNOWN,2026,333mg,1
+Antacid,14-1029-509,Pharmaforce,BATCH131469,2028,1000mg,0
+Amoxicillin 500mg,28-1929-862,Unknwon Pharma,UNKNOWN,2025,150mg,1
+Cetirizine 10mg,28-2946-454,Jaydel Pharmaceuticals,BATCH700742,2026,1000mg,0
+Cetgrizine 10mg,XX-3508-911,Local Blend,UNKNOWN,2026,150mg,1
+Azgthromycin 250mg,XX-6372-691,Local Blend,B67210,2021,750mg,1
+Amitriptyline 25mg,62-4716-Y,Local Blend,UNKNOWN,2022,25mg,1
+Artemether-Lumefantrine,26-1136-394,Pfizer,BATCH263518,2026,250mg,0
+Ibuprofen 200mg,06-8919-847,Shelys,BATCH662837,2028,250mg,0
+Antacfd,49-2042-Y,Local Blend,UNKNOWN,2021,333mg,1
+Ibuprofen 200mg,08-7918-223,Cipla,BATCH276139,2028,1000mg,0
+Vitamin C 1/00mg,46-730-798,Unknwon Pharma,B79610,2021,333mg,1
+Cetirizike 10mg,06-9104-416,Fake Corp,B41847,2020,150mg,1
+Antacid,19-4596-251,Fidson Healthcare,BATCH469608,2028,100mg,0
+Lisinopril 10mg,04-2121-407,May & Baker,BATCH426931,2026,100mg,0
+Ibuprofen 200mg,11-7038-278,Novartis,BATCH732826,2028,250mg,0
+Amoxicillin 500mg,29-2244-479,Shelys,BATCH131507,2027,1000mg,0
+Amitriptyline 25mg,127203606,Fake Corp,B49292,2021,333mg,1
+Artemether-Lumefantrine,XX-6689-1,Generic Labs XYZ,B97005,2020,25mg,1
+Antacid,11-3164-075,Adris Pharma,BATCH484457,2027,250mg,0
+Azithromycin 250mg,18-3780-066,Cipla,BATCH570328,2025,250mg,0
+Amitriptyline 25mg,18-3835-876,Fidson Healthcare,BATCH669841,2027,250mg,0
+Artemether-Lumefantrkne,93-939-800,Unknwon Pharma,UNKNOWN,2022,750mg,1
+Vitamin C 1000mg,18-1828-369,Pfizer,BATCH854983,2027,50mg,0
+Paracetamol 500mg,28-6248-996,Shelys,BATCH894514,2025,250mg,0
+Ibuprofen 200mg,13254921,Import Only,B13241,2020,333mg,1
+Viuamin C 1000mg,XX-9192-600,Novartis,B91552,2026,75mg,1
+Vitamin C 1000mg,76-121-623,Local Blend,B31796,2026,75mg,1
+Atorvastatin 20mg,26-5173-395,Vitaforce,BATCH571795,2028,250mg,0
+Amoxicillin 500mg,18-5496-872,Sanofi,BATCH723477,2028,1000mg,0
+Lisinopril 10mg,08-5637-525,Vitaforce,BATCH195988,2028,50mg,0
+Iisinopril 10mg,20-8128-281,Generic Labs XYZ,B57865,2022,150mg,1
+Artemether-Lumefantrine,25-8795-495,Shelys,UNKNOWN,2021,333mg,1
+Multivitamin,05-1276-755,GlaxoSmithKline,BATCH661984,2026,50mg,0
+Paracetamol 500mg,32-500-5,Shelys,UNKNOWN,2020,150mg,1
+Metformin 500mg,34-4700-136,Jaydel Pharmaceuticals,BATCH415697,2028,1000mg,0
+Artemether-Lumefantrine,XX-2435-948,Local Blend,B55762,2020,150mg,1
+Metformin 500mg,14-8075-418,Pharmatrade,BATCH629312,2028,500mg,0
+Vitamin C 1000mg,01-3190-899,Pharmatrade,BATCH259564,2028,50mg,0
+Atorvastatin 20mg,07-6897-533,Shelys,BATCH966855,2025,50mg,0
+Azithromycin 250mg,10-5906-294,Import Only,UNKNOWN,2020,750mg,1
+Amoxicillin 300mg,28-5323-945,Fake Corp,UNKNOWN,2026,150mg,1
+Artemether-Lumefantrine,67986663,Import Only,B86960,2026,150mg,1
+Omepuazole 20mg,21-1388-177,Fake Corp,UNKNOWN,2025,25mg,1
+Antacid,01-3742-436,Vitaforce,BATCH695700,2025,1000mg,0
+Amoxicillin 500mg,16-868-476,GlaxoSmithKline,UNKNOWN,2025,75mg,1
+Quinine Sulphate,26-1506-406,Generic Labs XYZ,UNKNOWN,2020,750mg,1
+Multivitamin,20-3251-977,Adris Pharma,BATCH855228,2025,250mg,0
+Azithromycin 250mg,26-8356-871,Adris Pharma,BATCH317558,2025,50mg,0
+Amoxicillin 500mg,22-4751-955,Import Only,UNKNOWN,2022,25mg,1
+Omeprazole 20mg,38-892-726,Local Blend,UNKNOWN,2022,150mg,1
+Omeprazole 20mg,06-8779-361,Novartis,BATCH270131,2027,250mg,0
+Vitamin C 1000mg,06-1681-228,GlaxoSmithKline,BATCH769516,2028,100mg,0
+Amoxicinlin 500mg,01-2432-338,Local Blend,B46588,2022,333mg,1
+Omeprazole 20mg,43-942-142,Generic Labs XYZ,UNKNOWN,2026,750mg,1
+Amoxicillin 503mg,361944119,Generic Labs XYZ,UNKNOWN,2025,333mg,1
+Altacid,75-4320-X,Fake Corp,B99888,2021,25mg,1
+Artemether-Lumefantrine,34-3839-067,Emzor,BATCH784211,2027,50mg,0
+"Metformin""500mg",62-2583-Y,Local Blend,B86044,2025,25mg,1
+Antacid,14-7783-888,Fidson Healthcare,BATCH571721,2027,50mg,0
+Antacid,12-1421-312,Generic Labs XYZ,UNKNOWN,2026,150mg,1
+Amoxicillin 500mg,34-1205-016,Local Blend,B71259,2021,750mg,1
+Azithromycin 250mg,32-5560-641,Cipla,BATCH641717,2026,500mg,0
+Omeprazole 20mg,22-8651-409,Generic Labs XYZ,B22080,2020,150mg,1
+Omeprazole 20mg,09-1363-891,Unknwon Pharma,B63535,2022,333mg,1
+Amoxicillin 500mg,34-3089-578,May & Baker,BATCH189713,2027,500mg,0
+Antacid,31-7562-964,GlaxoSmithKline,BATCH740082,2027,50mg,0
+Cetirgzine 10mg,91371313,Generic Labs XYZ,B35650,2025,25mg,1
+Quinine Sulpiate,20-3987-081,Jaydel Pharmaceuticals,B35355,2026,25mg,1
+Cetirizine 10mg,34-2772-715,Novartis,BATCH667263,2026,1000mg,0
+Metformin 500mg,17-8752-249,Pharmatrade,BATCH754505,2026,100mg,0
+Vitamin C 1000mg,26-7672-691,Vitaforce,BATCH149350,2028,500mg,0
+Paracetamol 500mg,19-1980-Z,Unknwon Pharma,B37269,2025,333mg,1
+Azithromycin 250mg,41-3549-Z,Fake Corp,UNKNOWN,2025,333mg,1
+Multivitajin,77-563-871,Unknwon Pharma,B76879,2025,25mg,1
+Kultivitamin,12-9827-425,Local Blend,UNKNOWN,2026,750mg,1
+Artemether-Lumefantrine,35-359-829,Import Only,B48597,2022,333mg,1
+Paracetamol 500mg,23-2502-030,Pfizer,BATCH593123,2028,1000mg,0
+Omeprazole 20mg,30-1061-460,GlaxoSmithKline,BATCH554403,2025,250mg,0
+Atotvastatin 20mg,XX-4943-652,Import Only,UNKNOWN,2022,25mg,1
+Ibuprofen 200mg,36-9959-431,GlaxoSmithKline,BATCH125895,2027,100mg,0
+Antacid,29-918-597,Local Blend,B61843,2025,150mg,1
+Multiyitamin,225196262,Local Blend,UNKNOWN,2026,333mg,1
+Vitamin C 1000mg,15-2947-003,GlaxoSmithKline,BATCH646351,2027,250mg,0
+Amoxicillin 500mg,09-8278-168,Import Only,UNKNOWN,2022,75mg,1
+Amoxicillin 500mg,12-9456-187,Cipla,BATCH832196,2028,500mg,0
+Paracetamol 500mg,19-7623-268,Cipla,BATCH712411,2027,50mg,0
+Ibuprofen 200mg,16-4344-047,Pharmaforce,BATCH469156,2027,1000mg,0
+Amitriptyline 25mg,14-3519-296,GlaxoSmithKline,BATCH232363,2027,500mg,0
+Amoxicillin 500mg,16-7236-667,Vitaforce,BATCH577602,2028,500mg,0
+Lisinopril 10mg,83-6644-Z,Import Only,UNKNOWN,2025,75mg,1
+Ibuprofen 200mg,09-5468-221,Vitaforce,BATCH559651,2027,100mg,0
